@@ -1,0 +1,31 @@
+{
+  "aibom_version": "1.0",
+  "generated_at": "2026-12-23T08:39:21.082192Z",
+  "model": {
+    "id": "meta-llama/unsafe-model",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "type": "language-model",
+    "framework": "safetensors"
+  },
+  "dependencies": [
+    {
+      "name": "transformers",
+      "version": "4.45.0",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "torch",
+      "version": "2.13.0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0",
+      "license": "Apache-2.0"
+    }
+  ],
+  "supply_chain": {
+    "source_registry": "huggingface.co",
+    "provenance_verified": true
+  }
+}
