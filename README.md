@@ -1,16 +1,12 @@
-Here is the **final, perfectly formatted README** with all 7 screenshots placed in their correct logical sections. Copy this entire block and paste it into your GitHub `README.md` file.
 
-***
-
-```markdown
 # Secure AI Supply Chain & Model Provenance Platform
 
-## 📌 Executive Summary
+## Executive Summary
 Senior AI Security roles require securing the **model and knowledge supply chain**: provenance, integrity, poisoning risk, and SBOM generation. This project implements a **pre-deployment validation pipeline** that verifies model authenticity, generates an AI-BOM, and enforces policy gates before any model enters production. The pipeline is designed with a **Zero-Trust Supply Chain** principle: no model is trusted without cryptographic proof of its origin and integrity.
 
-## 🏗️ System Architecture
+##  System Architecture
 
-```mermaid
+
 graph LR
     A[Model Request] --> B{Provenance Check}
     B -->|Approved| C[Compute SHA-256]
@@ -29,7 +25,7 @@ graph LR
 4. **Policy Gate Evaluation:** Enforces rules for source, blocked patterns, signing, and AI-BOM presence.
 5. **Enforcement:** Blocks unapproved models before deployment; allows only cryptographically verified models.
 
-## 🎯 Senior-Level Controls
+## Level Controls
 
 | Control | Implementation |
 | :--- | :--- |
@@ -40,7 +36,7 @@ graph LR
 | **Signature Verification** | Cosign/Sigstore integration required |
 | **Supply Chain Gate** | Block unapproved models before deployment |
 
-## 💻 Technical Stack & Architecture
+##  Technical Stack & Architecture
 
 **Project Structure:**
 ```
@@ -65,7 +61,7 @@ ai-supply-chain-security/
 **Provenance Allowlist & SHA-256 Verification:**
 <img width="1364" height="539" alt="Provenance Verification" src="https://github.com/user-attachments/assets/ae3d368c-8798-472d-8194-5446439059c0" />
 
-## 🧪 Adversarial Assessment & Evidence
+##  Adversarial Assessment & Evidence
 
 ### 1. Test 1 — Approved Model (Blocked due to missing signature)
 - **Model:** `meta-llama/Llama-3.2-1B`
@@ -94,7 +90,7 @@ The pipeline generates an `aibom.json` with the model's dependencies, licenses, 
 
 <img width="1359" height="120" alt="Generated AI-BOM" src="https://github.com/user-attachments/assets/56ca6f8a-440c-4722-91e0-73b6c37137db" />
 
-## 🚀 How to Run
+##  How to Run
 1. **Install Dependencies:**
    ```bash
    pip install huggingface_hub requests pyyaml
@@ -109,7 +105,7 @@ The pipeline generates an `aibom.json` with the model's dependencies, licenses, 
    type aibom.json
    ```
 
-## 🎯 Senior-Level Skills Demonstrated
+##  Skills Demonstrated
 - **AI Supply Chain Security:** Model provenance, integrity, and SBOM
 - **Policy-as-Code:** Automated gates for model admission
 - **Artifact Signing:** Cosign/Sigstore integration readiness
@@ -119,4 +115,3 @@ The pipeline generates an `aibom.json` with the model's dependencies, licenses, 
 
 ---
 *Conducted by Salphine Chemos as part of an AI Security Engineering portfolio.*
-```
