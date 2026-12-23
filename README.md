@@ -1,12 +1,12 @@
 
 # Secure AI Supply Chain & Model Provenance Platform
 
-## Executive Summary
+##  Executive Summary
 Senior AI Security roles require securing the **model and knowledge supply chain**: provenance, integrity, poisoning risk, and SBOM generation. This project implements a **pre-deployment validation pipeline** that verifies model authenticity, generates an AI-BOM, and enforces policy gates before any model enters production. The pipeline is designed with a **Zero-Trust Supply Chain** principle: no model is trusted without cryptographic proof of its origin and integrity.
 
 ##  System Architecture
 
-
+```mermaid
 graph LR
     A[Model Request] --> B{Provenance Check}
     B -->|Approved| C[Compute SHA-256]
@@ -90,7 +90,7 @@ The pipeline generates an `aibom.json` with the model's dependencies, licenses, 
 
 <img width="1359" height="120" alt="Generated AI-BOM" src="https://github.com/user-attachments/assets/56ca6f8a-440c-4722-91e0-73b6c37137db" />
 
-##  How to Run
+## 🚀 How to Run
 1. **Install Dependencies:**
    ```bash
    pip install huggingface_hub requests pyyaml
